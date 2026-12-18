@@ -16,7 +16,7 @@ pipeline {
 
         stage('Test') {
             steps {
-                sh 'test -f index.html'
+                bat 'if exist index.html (echo HTML file found) else (echo HTML file not found & exit /b 1)'
             }
         }
 
